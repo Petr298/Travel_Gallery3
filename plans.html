@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Планы поездок</title>
+  <link rel="stylesheet" href="assets/styles/main.css" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#4169e1" />
+  <link rel="icon" href="icon-192.png" />
+</head>
+<body>
+  <header>
+    <h1>Галерея путешествий</h1>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="plans.html">Планы</a>
+      <a href="contact.html">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Планы поездок</h2>
+    <ul>
+      <li>Горы — Июль 2025</li>
+      <li>Море — Август 2025</li>
+      <li>Город — Сентябрь 2025</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Галерея путешествий</p>
+  </footer>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('serviceworker.js')
+          .then(reg => console.log('SW зарегистрирован'))
+          .catch(err => console.log('Ошибка:', err));
+      });
+    }
+  </script>
+</body>
+</html>
